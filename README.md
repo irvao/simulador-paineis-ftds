@@ -1,4 +1,4 @@
-# Simulador de painéis para FuelTech Vision
+# PainelLab: simulador de painéis para FuelTech Vision
 
 Simulador **não oficial** e gratuito de painéis (temas `.ftds`) feitos no FuelTech Vision. Roda direto no navegador:
 
@@ -14,7 +14,7 @@ Simulador **não oficial** e gratuito de painéis (temas `.ftds`) feitos no Fuel
 
 ## Temas de exemplo
 
-Central, Madeira, Cockpit, Painel 80, Planilha colunas e Planilha barras, feitos por Irving + Desprogramável. Dá pra baixar o `.ftds` de cada um pelo próprio site. Confira sempre no carro parado antes de rodar.
+Central, Painel 80 e Planilha, feitos por Irving. Dá pra baixar o `.ftds` de cada um pelo próprio site. Confira sempre no carro parado antes de rodar.
 
 ## Limitações
 
@@ -22,7 +22,11 @@ Central, Madeira, Cockpit, Painel 80, Planilha colunas e Planilha barras, feitos
 
 ## Aviso
 
-Projeto independente, sem nenhum vínculo com a FuelTech, que não criou, não revisou e não dá suporte a ele. FuelTech, FT700, FT700PLUS e Vision são marcas dos seus donos e aparecem aqui só pra dizer com que arquivos o simulador funciona. Nenhum logo, fonte, imagem ou tema original da FuelTech é usado.
+Projeto independente, sem nenhum vínculo com a FuelTech, que não criou, não revisou e não dá suporte a ele. FuelTech, FT700, FT700PLUS e Vision são marcas dos seus donos e aparecem aqui só pra dizer com que arquivos o simulador funciona. Nenhum logo, fonte, imagem ou tema original da FuelTech é usado, e a moldura da tela é um desenho genérico.
+
+## Contato
+
+Feito por Irving. Instagram [@irvao1](https://instagram.com/irvao1) · e-mail o@irving.com.br
 
 ## Créditos
 
