@@ -2,7 +2,7 @@
 
 Simulador **não oficial** e gratuito de painéis (temas `.ftds`) feitos no FuelTech Vision. Roda direto no navegador:
 
-**https://irvao.github.io/simulador-paineis-ftds/**
+**https://irvao.com.br/simulador-paineis-ftds/**
 
 ## O que ele faz
 
